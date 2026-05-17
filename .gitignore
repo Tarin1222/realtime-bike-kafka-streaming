@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+bike-stream-processor-data/
+bike-stream-processor-v2-data/
+*.exe
+*.tgz
+*.winmd
+7-Zip/
+kafka_2.13-3.9.2/
+*.log
