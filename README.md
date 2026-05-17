@@ -134,3 +134,8 @@ cd "$env:USERPROFILE\\Downloads\\weather-kafka-project"
 
 .\\venv\\Scripts\\activate
 
+
+## Video Demo
+
+Video demo link:
+https://drive.google.com/file/d/1pWmjzZIKAtqrNZm4zHLKYPbv3e9-v7Yl/view?usp=drive_link
